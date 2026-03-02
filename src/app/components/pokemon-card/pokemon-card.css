@@ -1,0 +1,13 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  padding: 10px;
+  text-transform: capitalize;
+  background: #f9f9f9;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+}

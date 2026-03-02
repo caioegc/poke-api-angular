@@ -1,0 +1,14 @@
+<section>
+  @if(pokemonSelecionado) {
+    <div class="detalhes-pokemons">
+      <p>{{pokemonSelecionado.name}}</p>
+      <img [src]="pokemonSelecionado.sprites.front_default" [alt]="'Foto de frente do ' + pokemonSelecionado.name">
+      <p>Peso: {{ pokemonSelecionado.weight }}</p>
+      <p>Altura: {{ pokemonSelecionado.height }}</p>
+      
+      <button routerLink="/">Voltar para a Lista</button>
+    </div>
+  } @else {
+    <p style="text-align: center; margin-top: 50px;">Carregando informações do Pokémon...</p>
+  }
+</section>

@@ -1,0 +1,39 @@
+
+
+
+.navbar-principal {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+  border-bottom: 1px solid #ddd;
+  gap: 30px;
+  background-color: white;
+}
+
+.navbar-principal .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar-principal .links {
+  display: flex;
+  gap: 15px;
+  margin-left: auto; 
+}
+
+.navbar-principal .links a {
+  text-decoration: none;
+  background-color: #FFCB05;
+  color: black;
+  padding: 8px 15px;
+  border-radius: 7px;
+  transition: 0.3s ease;
+  border: 0.5px solid #FFCB05;
+}
+
+.navbar-principal .links a:hover {
+  background-color: #526D8D;
+  color: white;
+  border: 0.5px solid #526D8D
+}

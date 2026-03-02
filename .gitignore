@@ -6,6 +6,9 @@
 /out-tsc
 /bazel-out
 
+# Ocultar variáveis de ambiente
+src/environments/environment.ts
+
 # Node
 /node_modules
 npm-debug.log

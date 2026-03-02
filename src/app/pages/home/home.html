@@ -1,0 +1,15 @@
+<div class="search" style="padding: 20px; display: flex; justify-content: center;">
+  <input 
+    type="text" 
+    placeholder="Pesquise aqui seu pokemon" 
+    [(ngModel)]="termoPesquisa" 
+    (ngModelChange)="filtrarPokemon()">
+</div>
+
+<section>
+  <div class="pokemoncard">
+    @for (p of pokemons; track p.name) {
+      <app-pokemon-card [pokemon]="p"></app-pokemon-card>
+    }
+  </div>
+</section>

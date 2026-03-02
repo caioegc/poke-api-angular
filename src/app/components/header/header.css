@@ -1,0 +1,67 @@
+nav {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 1px solid #ddd;
+    gap: 30px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+.links {
+    display: flex;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.links a {
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 7px;
+    transition: 0.3s ease;
+    border: 0.5px solid black;
+}
+
+.links a:hover {
+    background-color: white;
+    color: black;
+    border: 0.5px solid black;
+}
+
+.btn-login, .btn-sair {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: white;
+    color: black;
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-login:hover, .btn-sair:hover {
+    background-color: #f1f1f1;
+}
+
+.perfil-usuario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone-perfil {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #3b4cca;
+}

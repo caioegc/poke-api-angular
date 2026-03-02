@@ -1,0 +1,13 @@
+.footerPokemon{
+    display: flex;
+    background-color: #FFCB05;
+    height: 200px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+p{
+    color: black;
+    
+}

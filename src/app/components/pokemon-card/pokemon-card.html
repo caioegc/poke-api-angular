@@ -1,0 +1,4 @@
+<div class="card" [routerLink]="['/pokemon', pokemon.name]" style="cursor: pointer;">
+  <img [src]="getPokemonImagem(pokemon.url)" [alt]="'Foto de frente do ' + pokemon.name">
+  <p>{{pokemon.name}}</p>
+</div>

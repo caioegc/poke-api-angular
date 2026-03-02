@@ -1,0 +1,51 @@
+.container-pagina {
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+  min-height: 60vh;
+}
+
+.conteudo {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  line-height: 1.6;
+}
+
+.conteudo h2 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.conteudo p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.links-contato {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.links-contato a {
+  text-decoration: none;
+  background-color: #3b4cca; 
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.links-contato a:hover {
+  background-color: #2a3796;
+}
